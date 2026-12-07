@@ -1,6 +1,6 @@
 # 16x2 I2C LCD with Arduino
 
-[![Compile sketches](https://github.com/ali-A-M99/LCD-PROJECT-Liquid-Crystal-Display-/actions/workflows/compile.yml/badge.svg)](https://github.com/ali-A-M99/LCD-PROJECT-Liquid-Crystal-Display-/actions/workflows/compile.yml)
+[![Compile sketches](https://github.com/ali-A-M99/I2C-LCD-Display/actions/workflows/compile.yml/badge.svg)](https://github.com/ali-A-M99/I2C-LCD-Display/actions/workflows/compile.yml)
 ![Board: Arduino Uno R3](https://img.shields.io/badge/board-Arduino%20Uno%20R3-00979D?logo=arduino&logoColor=white)
 ![Language: C++](https://img.shields.io/badge/language-C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
